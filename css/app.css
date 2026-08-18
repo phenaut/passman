@@ -892,6 +892,13 @@
   font-style: italic;
   font-weight: bold;
 }
+#app-content #app-content-wrapper .credential-table tr .changed-date {
+  color: var(--color-text-maxcontrast);
+  float: right;
+  font-size: 12px;
+  margin: 4px 8px 0 12px;
+  white-space: nowrap;
+}
 #app-content #app-content-wrapper .credential-table tr td {
   cursor: pointer;
   padding: 5px;
